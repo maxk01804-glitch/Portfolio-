@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech 27 | Max's Graphics Design Portfolio</title>
+  <link rel="stylesheet"  href="Portfolio (css).css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Max's Portfolio(Tech27)</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="toggle-theme">⚙️ Dark Mode</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Maximillian's Portfolio</h1>
+    <p>At Tech 27, I bring together fashion aesthetics and futuristic design to craft visuals that are bold, immersive, and unforgettable. My work explores the intersection of creativity and technology, blending space‑inspired themes with modern branding techniques.
+    Fashion-inspired graphics design with bold creativity.</p>
+    <a href="#work" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      My name is Maximillian, the creative mind behind Tech 27. 
+      I am a graphics designer with a passion for blending fashion, technology, and futuristic aesthetics into bold visual experiences. 
+      My journey began with a fascination for space and modern design, leading me to explore how these elements can be integrated into compelling graphics. 
+      At Tech 27, I specialize in creating designs that not only capture attention but also tell a story. 
+      Whether it's branding, digital art, or promotional materials, my goal is to push the boundaries of creativity and deliver work that stands out in today's fast-paced digital world.   
+    </p>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="work">
+    <h2>My Work</h2>
+    <div class="gallery">
+      <div class="card">
+        <img src="images/Space_31_OBGA.OIGP.Nw146A.6_.Wyk2dMeHPd_Space.jpg" alt="Space Logo Design">
+        <p>Space Logo Design</p>
+      </div>
+      <div class="card">
+        <img src="images/a space-themed abstr.jpeg" alt="Abstract Space Design">
+        <p>Abstract Space Design</p>
+      </div>
+        <div class="card">
+            <img src="images/a futuristic smart c.png" alt="Futuristic Design">
+            <p>Futuristic Design</p>
+        </div>
+        <div class="card">
+            <img src="images/Portfolio image.jpeg" alt="Modern Fashion Design">
+            <p>Modern Fashion Design</p>  
+        </div>  
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mail to:maxk01804@gmail.com">maxk01804@gmail.com</a></p>
+    <p>Phone: tel 07073024163</p>
+    <p>Instagram: <a href="https://instagram.com/maxkarl2026" target="_blank">@maxkarl2026</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Tech 27 | Graphics Design Portfolio</p>
+  </footer>
+
+  <!-- Dark Mode Script -->
+  <script>
+    const toggleBtn = document.getElementById("toggle-theme");
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      toggleBtn.textContent = document.body.classList.contains("dark-mode") ? "☀️ Light Mode" : "⚙️ Dark Mode";
+    });
+
+    // Scroll animation
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          sec.classList.add("visible");
+        }
+      });
+    });
+  </script>
+</body>
+</html>
